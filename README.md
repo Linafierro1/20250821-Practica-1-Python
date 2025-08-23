@@ -4,4 +4,4 @@ Mi primer repositorio de la clase de python.
 
 ¡Estoy aprendiendo a usar GitHub!
 
-20250822 Segúndo Cambio de la clase Python
+20250822 Segúndo Cambio de la clase Python.
